@@ -1,0 +1,4 @@
+/vendor/bundle/
+/.bundle/
+/.rspec_status
+*.gem
